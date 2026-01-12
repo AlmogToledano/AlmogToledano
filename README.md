@@ -22,7 +22,7 @@ Developed a FastAPI backend for data processing and prediction services, integra
 Java OOP implementation of the classic brick-breaker game featuring multiple levels, animations, and accurate collision handling.  
 Designed to demonstrate object-oriented design, game loop logic, and physics-based interactions.
 
-### 🌱 Currently exploring:
+## 🌱 Currently exploring:
 Advanced AI techniques & Deep Learning  
 Full-Stack system design and scalability  
 Data visualization and analytics
